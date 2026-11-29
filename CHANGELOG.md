@@ -89,3 +89,5 @@
 - 2026-11-29 03:24 PKT: SAFETY GUARD 9th pause: equity $19.97, 3.7% below the 24h high $20.74 (ERA open, bid $0.0654 vs stop $0.0650). New buys paused until 09:24 PKT Nov 29; ERA still managed by its OCO. No override.
 
 - 2026-11-29 13:09 PKT: LIVE SELL: ERA at $0.0676 (breakeven stop $0.0677 via OCO; peak $0.0717, target $0.0725 not reached): -$0.004 (-0.05%). Running totals: 10 closed, 5W/5L, net +$0.09; cash $20.25 (budget $20.15). No open position; new buys allowed (pause #9 ended 09:24 PKT).
+
+- 2026-11-29 14:09 PKT: LIVE BUY: DODO $8.27 at $0.03953 (rsi+keltner+bollinger oversold, -4.2% vs 1h avg). OCO stop $0.03807 (-3.7%), target $0.04244 (+7.3%). Research: no new hack/delisting news; fully circulating supply (no unlocks); risk = Binance Monitoring Tag since May 2026. Second DODO trade (prior: -3.19% max-hold Nov 26).
