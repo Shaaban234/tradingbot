@@ -91,3 +91,10 @@
 - 2026-11-29 13:09 PKT: LIVE SELL: ERA at $0.0676 (breakeven stop $0.0677 via OCO; peak $0.0717, target $0.0725 not reached): -$0.004 (-0.05%). Running totals: 10 closed, 5W/5L, net +$0.09; cash $20.25 (budget $20.15). No open position; new buys allowed (pause #9 ended 09:24 PKT).
 
 - 2026-11-29 14:09 PKT: LIVE BUY: DODO $8.27 at $0.03953 (rsi+keltner+bollinger oversold, -4.2% vs 1h avg). OCO stop $0.03807 (-3.7%), target $0.04244 (+7.3%). Research: no new hack/delisting news; fully circulating supply (no unlocks); risk = Binance Monitoring Tag since May 2026. Second DODO trade (prior: -3.19% max-hold Nov 26).
+- 2026-11-29 15:40 PKT: tested, NOT changed (user asked after ERA: "update target/stop from RSI and other indicators"). paper/bt_dynexit.py + log, same 151d data, live v6.3 rules, $20.15 and $1000, full + both halves. Baseline: +70.1% / +28.3% / +46.0% at $20.15 (dd 17.9%); +27.9% / -3.6% / +32.7% at $1000.
+  - Sell on overbought (RSI/Bollinger/Keltner/StochRSI) once up 0.5R/1R/1.5R: +3.9% to -37% at $20; best (2 votes, 1R) +50.5% full but -0.9% 2nd half. Worse everywhere at $1000.
+  - Sell when Supertrend turns down after 1R/1.5R: -23.7% / +42.9%. Sell on bearish score while in profit: +49.9% / +62.0%.
+  - Re-aim the target each hour from ATR (close + 2-3 ATR): +25.4% / +31.4% (worse at $1000: -12.5% / -5.7%). Fixed 1.5R target: -16%.
+  - No breakeven move: +72.9% full at $20 but worse 2nd half (+39.6%) and worse at $1000 (+23.1%), so not robust. Lock +0.5R instead of breakeven: +36.5%. Breakeven at 1R: -7.2%.
+  - Why: these are dip buys; overbought readings come early in the bounce, so indicator exits cut the winners that go on to 2R, which pay for the losers. Keep fixed 2R target + breakeven at 1.5R + trail from 2R + runner mode. Re-check at the weekly report with more live trades.
+  - Note: ERA (Nov 28-29) was closed by the breakeven stop (peak +6.2%, 1.7R; target +7.3%), not by the 24h rule.
