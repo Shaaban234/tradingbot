@@ -87,3 +87,5 @@
 2026-11-28 21:09 PKT: SAFETY GUARD 8th pause: equity $20.20, 3.2% below the 24h high $20.86 (ERA open, slightly under water at $0.0672). New buys paused until 03:09 PKT Nov 29; ERA still managed by its OCO. No override.
 
 - 2026-11-29 03:24 PKT: SAFETY GUARD 9th pause: equity $19.97, 3.7% below the 24h high $20.74 (ERA open, bid $0.0654 vs stop $0.0650). New buys paused until 09:24 PKT Nov 29; ERA still managed by its OCO. No override.
+
+- 2026-11-29 13:09 PKT: LIVE SELL: ERA at $0.0676 (breakeven stop $0.0677 via OCO; peak $0.0717, target $0.0725 not reached): -$0.004 (-0.05%). Running totals: 10 closed, 5W/5L, net +$0.09; cash $20.25 (budget $20.15). No open position; new buys allowed (pause #9 ended 09:24 PKT).
