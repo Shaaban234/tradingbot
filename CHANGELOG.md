@@ -108,3 +108,4 @@
   - Trades it changes at $20: removes 18 (avg -1.07%) but the freed slot takes 13 others (avg -0.49%) - small net effect from ~30 trades.
   - Many-slot check (5 and 10 slots, 600-1000 trades, so nearly every signal is taken): rule makes the average trade worse or equal (-0.06% -> -0.11%/-0.19%; -0.26% -> -0.28%). The $20 gain comes from which trades happened to fill the single slot, not from BTC drops predicting losses.
   - Keep the live BTC rule (when BTC 4h trend is down, only buy coins still in their own uptrend; worth +70% vs +29% without it).
+- 2026-11-29 17:24 PKT: SAFETY GUARD 10th pause: equity $20.03, 3.05% below the 24h high $20.67 (set ~07:54 PKT Nov 29 while ERA was up). DODO open at bid ~$0.0389 (-1.6%). New buys paused 6h until 23:24 PKT Nov 29; DODO still managed by its OCO. With MAX_POS=1 no new buy was possible anyway while DODO is open. Working as designed, no override.
