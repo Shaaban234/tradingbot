@@ -151,3 +151,8 @@
 - 21:18Z: btc_pump.py -> BTC $52,690, +3.6% above crash low $50,855 and above its 12h average ($52,682) -> PUMP=YES.
 - Called /api/control action=resume per the user's instruction ("start buying when bitcoin starts pumping"). Flat, cash $19.86.
 - Bot's own loss-limit pause #15 still blocks new buys until 22:54Z (03:54 PKT); first possible buy is the 23:09Z run.
+
+## 2026-12-04 02:34 PKT — SAFETY GUARD 16th pause (while FLAT)
+- 21:24Z run: equity $19.86 is 4.2% below the 24h high $20.74 (set ~04:54Z Dec 3). New buys paused 6h, until 03:24Z Dec 4 (08:24 PKT). pause_until_ms 1796354669474.
+- Fired while FLAT (all cash) — the exact case the Dec 7 'no new loss-limit pause while flat' re-test is about. The $20.74 high stays in the 24h window until ~04:54Z, so another pause at the 03:24Z run is likely (to ~09:24Z / 14:24 PKT). No override.
+- User pause had been lifted at 21:19Z per the BTC-recovery rule; buying is now blocked only by this guard.
