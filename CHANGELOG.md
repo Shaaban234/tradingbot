@@ -156,3 +156,7 @@
 - 21:24Z run: equity $19.86 is 4.2% below the 24h high $20.74 (set ~04:54Z Dec 3). New buys paused 6h, until 03:24Z Dec 4 (08:24 PKT). pause_until_ms 1796354669474.
 - Fired while FLAT (all cash) — the exact case the Dec 7 'no new loss-limit pause while flat' re-test is about. The $20.74 high stays in the 24h window until ~04:54Z, so another pause at the 03:24Z run is likely (to ~09:24Z / 14:24 PKT). No override.
 - User pause had been lifted at 21:19Z per the BTC-recovery rule; buying is now blocked only by this guard.
+
+## 2026-12-04 04:57 PKT — USER PAUSE (new rule: resume only above BTC $55k)
+- User: "Start your buying if BTC crosses 55k else it should be paused." -> /api/control action=pause (paused_by_user=true). Flat, cash $19.86.
+- New resume rule (replaces the 3%-bounce rule): resume when BTC/USDT last price > $55,000. Checked every 30 min while flat; if BTC drops back under $55k after resuming, pause again.
