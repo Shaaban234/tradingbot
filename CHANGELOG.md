@@ -146,3 +146,8 @@
 - Totals: 16 closed, 7W/9L, net -$0.29. PKT Dec 3 (ends 19:00Z) -$0.71 (under $1).
 - 18:20Z: USER asked to stop buying (BTC crashing) -> /api/control action=pause (paused_by_user). Flat, all cash.
 - USER: "Start buying when bitcoin starts pumping." Resume rule I use: BTC/USDT last price >= 3% above its crash low AND above its 12-hour average (hourly closes); checked every 15 min; then action=resume. Loss-limit pause #15 also runs until 22:54Z.
+
+## 2026-12-04 02:19 PKT — USER PAUSE LIFTED (BTC recovery rule met)
+- 21:18Z: btc_pump.py -> BTC $52,690, +3.6% above crash low $50,855 and above its 12h average ($52,682) -> PUMP=YES.
+- Called /api/control action=resume per the user's instruction ("start buying when bitcoin starts pumping"). Flat, cash $19.86.
+- Bot's own loss-limit pause #15 still blocks new buys until 22:54Z (03:54 PKT); first possible buy is the 23:09Z run.
