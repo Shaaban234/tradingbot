@@ -135,3 +135,8 @@
 - 14:39Z: bought $6.00 of OPG at $0.1395 (dip -7.8% vs 1h avg; rsi/keltner/bollinger/zscore oversold; no whale flow). OCO stop $0.1311 (-6.0%), target $0.1563 (+12.0%).
 - Research: no hack/delisting/lawsuit news; OpenGradient AI-compute L1, ~$35M cap, ~25% unlocked. Monthly unlocks on the 21st (~3.8% of mcap) -> added OPG 2026-12-21 to unlocks.json (live+paper, 26 events). Previous live OPG trade Nov 30: +4.7%.
 - Cash $14.23, equity $20.22; runs=938, no errors.
+
+## 2026-12-03 21:54 PKT — SAFETY GUARD 15th pause (while HOLDING OPG)
+- 16:54Z run: equity $20.06 was 3.3% below the 24h high $20.74 (high set ~04:54Z Dec 3). New buys paused 6h, until 22:54Z (03:54 PKT Fri).
+- Fired while holding OPG (entry $0.1395, mark $0.1357, unrealised ~ -$0.16); OPG OCO stop $0.1311 / target $0.1563 stays live. No override.
+- Context for the Dec 7 re-test: most of the gap to the 24h high is the realised NIGHT loss (-$0.33) plus earlier drift; OPG's open loss tipped it over.
