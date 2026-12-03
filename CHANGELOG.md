@@ -140,3 +140,9 @@
 - 16:54Z run: equity $20.06 was 3.3% below the 24h high $20.74 (high set ~04:54Z Dec 3). New buys paused 6h, until 22:54Z (03:54 PKT Fri).
 - Fired while holding OPG (entry $0.1395, mark $0.1357, unrealised ~ -$0.16); OPG OCO stop $0.1311 / target $0.1563 stays live. No override.
 - Context for the Dec 7 re-test: most of the gap to the 24h high is the realised NIGHT loss (-$0.33) plus earlier drift; OPG's open loss tipped it over.
+
+## 2026-12-03 23:22 PKT — LIVE SELL OPG + USER PAUSE (BTC crash)
+- OPG stop-loss filled at $0.1311 (entry $0.1395): -$0.373 (-6.21%). BTC -13% in 24h (~$51.7k, low $50.9k); OPG -17.5%.
+- Totals: 16 closed, 7W/9L, net -$0.29. PKT Dec 3 (ends 19:00Z) -$0.71 (under $1).
+- 18:20Z: USER asked to stop buying (BTC crashing) -> /api/control action=pause (paused_by_user). Flat, all cash.
+- USER: "Start buying when bitcoin starts pumping." Resume rule I use: BTC/USDT last price >= 3% above its crash low AND above its 12-hour average (hourly closes); checked every 15 min; then action=resume. Loss-limit pause #15 also runs until 22:54Z.
