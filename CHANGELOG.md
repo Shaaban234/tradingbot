@@ -160,3 +160,7 @@
 ## 2026-12-04 04:57 PKT — USER PAUSE (new rule: resume only above BTC $55k)
 - User: "Start your buying if BTC crosses 55k else it should be paused." -> /api/control action=pause (paused_by_user=true). Flat, cash $19.86.
 - New resume rule (replaces the 3%-bounce rule): resume when BTC/USDT last price > $55,000. Checked every 30 min while flat; if BTC drops back under $55k after resuming, pause again.
+
+## 2026-12-04 08:34 PKT — SAFETY GUARD 17th pause (while FLAT, re-fire)
+- 03:24Z run: equity $19.86 is 4.2% below the 24h high $20.74 (set ~04:54Z Dec 3). New buys paused until 09:24Z (14:24 PKT). pause_until_ms 1796376269625.
+- Second back-to-back flat pause (#16 then #17) from the same 24h high; the high leaves the window ~04:54Z, so no #18 expected. User pause ($55k BTC rule) also active.
