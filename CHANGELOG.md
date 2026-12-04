@@ -164,3 +164,7 @@
 ## 2026-12-04 08:34 PKT — SAFETY GUARD 17th pause (while FLAT, re-fire)
 - 03:24Z run: equity $19.86 is 4.2% below the 24h high $20.74 (set ~04:54Z Dec 3). New buys paused until 09:24Z (14:24 PKT). pause_until_ms 1796376269625.
 - Second back-to-back flat pause (#16 then #17) from the same 24h high; the high leaves the window ~04:54Z, so no #18 expected. User pause ($55k BTC rule) also active.
+
+## 2026-12-04 19:36 PKT — daily unlock refresh
+- Added CRO 2026-12-16 (~1.17B, ~2.25% of released supply, Cronos Strategic Reserve) and IRYS 2026-12-25 (~6% of circulating, first monthly release). Dropped STO (Dec 2). 27 events.
+- Bot still user-paused ($55k BTC rule; BTC ~$51.9k), flat, cash $19.86.

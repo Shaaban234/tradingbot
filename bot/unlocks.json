@@ -1,14 +1,8 @@
 {
- "updated_utc": "2026-12-03T14:52:00Z",
+ "updated_utc": "2026-12-04T14:36:00Z",
  "sources": "mrnasdog.com/token-unlocks (Nov+Dec 2026), Tokenomist via bittime.com (Nov 2026), app.tokenomics.com/unlocks, cryptorank.io/token-unlock, coinstats.app Dec 2026 calendar, cryptorank.io VC-vesting note (JTO final investor unlock Dec 7 2026)",
  "rule": "skip new buys from 7 days before to 1 day after an unlock of >=1% of supply (or unknown % and >=$5M)",
  "events": [
-  {
-   "sym": "STO",
-   "date": "2026-12-02",
-   "pct": 9.4,
-   "usd": null
-  },
   {
    "sym": "KITE",
    "date": "2026-12-03",
@@ -106,6 +100,12 @@
    "usd": 3770000.0
   },
   {
+   "sym": "CRO",
+   "date": "2026-12-16",
+   "pct": 2.25,
+   "usd": 46300000.0
+  },
+  {
    "sym": "ERA",
    "date": "2026-12-17",
    "pct": 2.38,
@@ -146,6 +146,12 @@
    "date": "2026-12-25",
    "pct": 4.78,
    "usd": 10000000.0
+  },
+  {
+   "sym": "IRYS",
+   "date": "2026-12-25",
+   "pct": 6.0,
+   "usd": 2000000.0
   },
   {
    "sym": "LIT",
