@@ -153,3 +153,20 @@ FULL = {"score": 0.1, "supertrend_dir": 1}
 engine.run_cycle(host="x", ex=ex); S = store.get_json(engine.STATE_KEY)
 assert not S["positions"] and "max hold" in S["trades"][-1]["exit_reason"]
 print("extend rule ok; RUNNER/EXTEND TESTS PASSED")
+
+# ---- BTC gate + quiet-while-paused (user rules, Dec 4). Sim BTC ~90000.
+print("\n--- BTC gate / quiet ---")
+engine.control("pause"); engine.control("btcgate", note="200000")
+S = store.get_json(engine.STATE_KEY); assert S["paused_by_user"] and S["btc_gate_paused"] and not S["positions"]
+n = len(SENT); engine.run_cycle(host="x", ex=ex); S = store.get_json(engine.STATE_KEY)
+assert S["paused_by_user"] and len(SENT) == n, f"quiet while paused+flat: {SENT[n:]}"
+engine.control("btcgate", note="55000"); n = len(SENT)
+engine.run_cycle(host="x", ex=ex); S = store.get_json(engine.STATE_KEY)
+assert not S["paused_by_user"] and any("buying resumed" in m for m in SENT[n:]), SENT[n:]
+engine.control("pause"); n = len(SENT)
+engine.run_cycle(host="x", ex=ex); S = store.get_json(engine.STATE_KEY)
+assert S["paused_by_user"] and len(SENT) == n, "manual pause must hold and stay quiet"
+engine.control("resume"); engine.control("btcgate", note="200000"); n = len(SENT)
+engine.run_cycle(host="x", ex=ex); S = store.get_json(engine.STATE_KEY)
+assert S["paused_by_user"] and S["btc_gate_paused"] and any("buying paused" in m for m in SENT[n:]), SENT[n:]
+print("BTC GATE / QUIET TESTS PASSED")

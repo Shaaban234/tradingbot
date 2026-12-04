@@ -15,6 +15,7 @@ PKT = timezone(timedelta(hours=5))
 FEE = 0.001
 VENUE = "testnet" if C.MODE == "testnet" else "live"
 STATE_KEY = f"state:{VENUE}"
+QUIET_SKIP = ("⏸️ Paused by you", "⏸️ Loss limit pause", "🛑 **Loss limit hit", "🚫")
 
 
 # ---------------------------------------------------------------- helpers
@@ -166,8 +167,17 @@ def run_cycle(host="", ex=None):
         S["last_run"] = {"utc": iso(ts), "secs": round(time.time() - ts / 1000, 1), "events": events}
         save(S)
         store.unlock("run")
-    msg = "\n".join(report[:1] + events + report[1:])
-    notify.send(msg)
+    # user request (Dec 4): no Discord messages while buying is paused and nothing is held,
+    # except real news (errors, BTC-gate resume/pause, emergency stop).
+    quiet = S.get("paused_by_user") and not S["positions"] and not S.get("approvals")
+    if quiet:
+        events = [e for e in events if not e.startswith(QUIET_SKIP)]
+        if events:
+            notify.send("\n".join(events))
+    else:
+        notify.send("\n".join(report[:1] + events + report[1:]))
+    if quiet:
+        return {"ok": True, "events": events}   # no daily summary either while paused and flat
     _daily(S, ts)
     return {"ok": True, "events": events}
 
@@ -303,6 +313,17 @@ def _cycle(S, ex, ts, events, report, host):
     paused, gmsg = guards.loss_guard(S, eq, ts)
     if gmsg:
         events.append(gmsg)
+    # user rule (Dec 4): buy only while BTC is above S["btc_gate"] (e.g. 55000); pause below it.
+    gate = S.get("btc_gate") or 0
+    if gate and "BTCUSDT" in data:
+        btc_px = data["BTCUSDT"][0][-1][4]
+        S["btc_last"] = btc_px
+        if btc_px > gate and S.get("paused_by_user") and S.get("btc_gate_paused"):
+            S["paused_by_user"] = False; S["btc_gate_paused"] = False
+            events.append(f"▶️ BTC is ${btc_px:,.0f}, above ${gate:,.0f}: buying resumed.")
+        elif btc_px < gate and not S.get("paused_by_user"):
+            S["paused_by_user"] = True; S["btc_gate_paused"] = True
+            events.append(f"⏸️ BTC is ${btc_px:,.0f}, below ${gate:,.0f}: buying paused (open trades still managed).")
     if S.get("paused_by_user"):
         paused = True
         events.append("⏸️ Paused by you: no new buys (open trades still managed). Open the resume link to restart.")
@@ -506,11 +527,17 @@ def control(action, symbol=None, ex=None, note=None):
     events = []
     try:
         if action == "pause":
-            S["paused_by_user"] = True
+            S["paused_by_user"] = True; S["btc_gate_paused"] = False   # a manual pause is not lifted by the BTC gate
             events.append("⏸️ Paused: no new buys. Open trades keep their stop-loss and take-profit on Binance.")
         elif action == "resume":
             S["paused_by_user"] = False; S["halted"] = False; S["pause_until_ms"] = 0
             events.append("▶️ Resumed: the bot may buy again on the next check.")
+        elif action == "btcgate":   # note = BTC price; buy only above it (0 turns the rule off)
+            gate = float(note or 0)
+            S["btc_gate"] = gate
+            S["btc_gate_paused"] = bool(gate and S.get("paused_by_user"))
+            save(S)
+            return 200, (f"BTC gate set: buying only while BTC is above ${gate:,.0f}." if gate else "BTC gate off.")
         elif action == "selftest":
             if C.MODE != "testnet":
                 return 400, "Self-test only runs in testnet mode."

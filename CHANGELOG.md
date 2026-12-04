@@ -168,3 +168,11 @@
 ## 2026-12-04 19:36 PKT — daily unlock refresh
 - Added CRO 2026-12-16 (~1.17B, ~2.25% of released supply, Cronos Strategic Reserve) and IRYS 2026-12-25 (~6% of circulating, first monthly release). Dropped STO (Dec 2). 27 events.
 - Bot still user-paused ($55k BTC rule; BTC ~$51.9k), flat, cash $19.86.
+
+## 2026-12-04 18:15Z — BTC $55k gate built into the bot; quiet while paused (user request)
+- User (23:09 PKT): "stop sending messages on claude and disco when buying is paused".
+- New `btc_gate` (control action `btcgate`, note=price): each 15-min run reads BTC; above the gate → resume buying,
+  below → pause. Only lifts pauses the gate set (a manual `pause` holds). Loss-limit pause is untouched.
+- While buying is paused and nothing is held: no Discord check report and no daily summary. Errors and the
+  gate's own resume/pause line still go out. Normal reports come back as soon as buying resumes or a trade is open.
+- Claude's 30-min chat check loop is stopped; the bot now applies the $55k rule itself. Tests: tests/sim.py (gate/quiet block).
