@@ -176,3 +176,6 @@
 - While buying is paused and nothing is held: no Discord check report and no daily summary. Errors and the
   gate's own resume/pause line still go out. Normal reports come back as soon as buying resumes or a trade is open.
 - Claude's 30-min chat check loop is stopped; the bot now applies the $55k rule itself. Tests: tests/sim.py (gate/quiet block).
+
+## 2026-12-05 00:10Z — Daily unlock refresh
+- Dropped KITE (Dec 3, past). No new events found (PUMP, WET, HYPE, PIEVERSE, CRO, ARB, ZRO, IRYS already listed). BTC $44.8k (low $42k): bot stays paused by the $55k gate, flat, quiet.
