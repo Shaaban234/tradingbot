@@ -179,3 +179,6 @@
 
 ## 2026-12-05 00:10Z — Daily unlock refresh
 - Dropped KITE (Dec 3, past). No new events found (PUMP, WET, HYPE, PIEVERSE, CRO, ARB, ZRO, IRYS already listed). BTC $44.8k (low $42k): bot stays paused by the $55k gate, flat, quiet.
+
+## 2026-12-07 00:10Z — Daily unlock refresh
+- Dropped ENA (Dec 5, past); nothing new found. BTC $46.5k: bot still paused by the $55k gate, flat, quiet, no errors.
