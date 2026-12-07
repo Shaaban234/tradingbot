@@ -182,3 +182,7 @@
 
 ## 2026-12-07 00:10Z — Daily unlock refresh
 - Dropped ENA (Dec 5, past); nothing new found. BTC $46.5k: bot still paused by the $55k gate, flat, quiet, no errors.
+
+## 2026-12-07 10:30Z — Weekly report 2
+- Week Nov 30-Dec 7: 5 live trades, 2W/3L, -$0.054. Totals 16 closed, 7W/9L, -$0.29; equity $19.86, flat, paused by the $55k gate (BTC ~$48.1k).
+- Re-test on fresh data (hist3/bt_cache3, 118 coins, 3956h): "no new loss-limit pause while flat" FAILS ($20.15 2nd half 28.9 vs 29.4; $1000 worse in all periods, dd 17.4 vs 15.1). Not implemented. "BTC -3%/24h skip" fails at $1000 again.
