@@ -1,20 +1,8 @@
 {
- "updated_utc": "2026-12-07T00:10:00Z",
+ "updated_utc": "2026-12-08T00:10:00Z",
  "sources": "mrnasdog.com/token-unlocks (Nov+Dec 2026), Tokenomist via bittime.com (Nov 2026), app.tokenomics.com/unlocks, cryptorank.io/token-unlock, coinstats.app Dec 2026 calendar, cryptorank.io VC-vesting note (JTO final investor unlock Dec 7 2026)",
  "rule": "skip new buys from 7 days before to 1 day after an unlock of >=1% of supply (or unknown % and >=$5M)",
  "events": [
-  {
-   "sym": "GRAM",
-   "date": "2026-12-06",
-   "pct": 1.27,
-   "usd": 35800000.0
-  },
-  {
-   "sym": "HYPE",
-   "date": "2026-12-06",
-   "pct": 2.0,
-   "usd": 620290000.0
-  },
   {
    "sym": "JTO",
    "date": "2026-12-07",
