@@ -189,3 +189,6 @@
 
 ## 2026-12-08 00:10Z — Daily unlock refresh
 - Dropped GRAM, HYPE (Dec 6, past); nothing new found. BTC $47.5k: still paused by the $55k gate, flat, quiet, no errors.
+
+## 2026-12-09 00:10Z — Daily unlock refresh
+- Dropped JTO, SOL (Dec 7, past); nothing new (STABLE, PUMP, APT already listed). BTC $47.4k: still paused by the $55k gate, flat, quiet, no errors.
