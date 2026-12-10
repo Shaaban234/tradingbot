@@ -192,3 +192,6 @@
 
 ## 2026-12-09 00:10Z — Daily unlock refresh
 - Dropped JTO, SOL (Dec 7, past); nothing new (STABLE, PUMP, APT already listed). BTC $47.4k: still paused by the $55k gate, flat, quiet, no errors.
+
+## 2026-12-10 00:10Z — Daily unlock refresh
+- Dropped STABLE, WPAY (Dec 8, past); added M (MemeCore) and UB (Unibase) Dec 12 (BeInCrypto/Tokenomist weekly). BTC $50.3k: still paused by the $55k gate, flat, quiet, no errors. Sniper (paper) bought COSTB, XIAOMIB, ZHONGJIB.
