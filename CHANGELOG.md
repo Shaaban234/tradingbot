@@ -195,3 +195,6 @@
 
 ## 2026-12-10 00:10Z — Daily unlock refresh
 - Dropped STABLE, WPAY (Dec 8, past); added M (MemeCore) and UB (Unibase) Dec 12 (BeInCrypto/Tokenomist weekly). BTC $50.3k: still paused by the $55k gate, flat, quiet, no errors. Sniper (paper) bought COSTB, XIAOMIB, ZHONGJIB.
+
+## 2026-12-11 00:10Z — Daily unlock refresh
+- Dropped WET (Dec 9, past); nothing new. BTC $46.9k: still paused by the $55k gate, flat, quiet, no errors.
