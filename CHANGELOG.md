@@ -198,3 +198,6 @@
 
 ## 2026-12-11 00:10Z — Daily unlock refresh
 - Dropped WET (Dec 9, past); nothing new. BTC $46.9k: still paused by the $55k gate, flat, quiet, no errors.
+
+## 2026-12-12 00:10Z — Daily unlock refresh
+- Dropped RAIN (Dec 10, past); added ARB Dec 16 (CoinGabbar lists Dec 16; kept Dec 15 too). BTC $47.3k: still paused by the $55k gate, flat, quiet, no errors. Sniper (paper) bought PREDICT.
