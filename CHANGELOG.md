@@ -208,3 +208,6 @@
 ## 2026-12-14 00:10Z — Workspace reset; daily refresh
 - The cloud workspace was replaced: the paper bots (snipe.py, daily_bots.py, btc_pump.py), their state files and the Discord webhook file were lost. The live bot on Vercel is unaffected (no errors; $55k gate still paused, BTC $47.7k). Repo re-cloned; control token file restored. Paper bots cannot run until rebuilt.
 - Unlocks: dropped PUMP, M, UB (Dec 12, past).
+
+## 2026-12-15 00:10Z — Daily refresh
+- Unlocks: dropped events before Dec 14. BTC $45.8k: still paused by the $55k gate, flat, quiet, no errors.
