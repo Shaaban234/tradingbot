@@ -214,3 +214,6 @@
 
 ## 2026-12-16 00:10Z — Daily refresh
 - Unlocks: dropped PIEVERSE (Dec 14, past). BTC $44.3k: still paused by the $55k gate, flat, quiet, no errors.
+
+## 2026-12-17 00:10Z — Daily refresh
+- Unlocks: dropped Dec 15 events (ARB, SEI, STRK). BTC $44.0k: still paused by the $55k gate, flat, quiet, no errors.
