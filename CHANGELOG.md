@@ -223,3 +223,6 @@
 
 ## 2026-12-19 00:10Z — Daily refresh
 - Unlocks: dropped ERA (Dec 17, past); added STRK Jan 15, ONDO Jan 17, LIT Jan 28 2027. BTC $45.8k: still paused by the $55k gate, flat, quiet, no errors.
+
+## 2026-12-22 00:10Z — Daily refresh
+- Unlocks: dropped Dec 20 events (LISTA, ZRO). BTC $45.0k: still paused by the $55k gate, flat, quiet, no errors.
