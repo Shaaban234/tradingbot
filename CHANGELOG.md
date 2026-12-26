@@ -229,3 +229,6 @@
 
 ## 2026-12-23 00:10Z — Daily refresh
 - Unlocks: dropped Dec 21 events (MORPHO, OPG). BTC $47.9k: still paused by the $55k gate, flat, quiet, no errors.
+
+## 2026-12-26 00:10Z — Daily refresh
+- Unlocks: dropped MON (Dec 24, past); no new Jan 2027 events beyond ONDO/STRK/LIT. BTC $49.9k: still paused by the $55k gate, flat, quiet, no errors.
