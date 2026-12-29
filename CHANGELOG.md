@@ -235,3 +235,6 @@
 
 ## 2026-12-27 00:10Z — Daily refresh
 - Unlocks: dropped Dec 25 events (XPL, IRYS). BTC $49.3k: still paused by the $55k gate, flat, quiet, no errors.
+
+## 2026-12-29 00:10Z — Daily refresh
+- Unlocks: dropped LIT (Dec 27, past). BTC $49.1k: still paused by the $55k gate, flat, quiet, no errors.
