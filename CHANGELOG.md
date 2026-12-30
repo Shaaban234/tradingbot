@@ -238,3 +238,6 @@
 
 ## 2026-12-29 00:10Z — Daily refresh
 - Unlocks: dropped LIT (Dec 27, past). BTC $49.1k: still paused by the $55k gate, flat, quiet, no errors.
+
+## 2026-12-30 00:10Z — Daily refresh
+- Unlocks: added Jan 2027 events TRUMP Jan 1, ENA Jan 5, ARB Jan 16, ONDO Jan 18 (some trackers say 17; both kept), ZRO Jan 20, XPL Jan 25, EIGEN Jan 30 (Phemex/cryptonews calendars). BTC $48.1k: still paused by the $55k gate, flat, quiet, no errors.
