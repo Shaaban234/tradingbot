@@ -244,3 +244,6 @@
 
 ## 2026-12-31 00:10Z — Daily refresh
 - Unlocks: dropped FF (Dec 29, past). BTC $50.1k: still paused by the $55k gate, flat, quiet, no errors.
+
+## 2027-01-02 00:10Z — Daily refresh
+- Unlocks: dropped Dec 2026 events. BTC $47.3k: still paused by the $55k gate, flat, quiet, no errors.
